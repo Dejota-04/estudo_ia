@@ -1,0 +1,5 @@
+.env
+*.env
+curso/
+__pychace__/
+*.pyc
